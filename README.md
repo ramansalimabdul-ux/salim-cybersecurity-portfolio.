@@ -1,20 +1,35 @@
 # Cybersecurity Practical Portfolio
 
-A small, evidence-based portfolio built from practical work completed during MSc Cybersecurity study.
+A developing portfolio of practical work completed during MSc Cybersecurity study. The projects are written to show the task, commands used, observed results, troubleshooting and the limits of the available evidence.
 
 ## Projects
 
-### 1. Digital Forensics: Initial Disk-Image Examination
-An introductory workflow using Kali Linux tools to inspect a disk image's partition layout and list filesystem entries.
+### 1. Digital Forensics — Initial Disk-Image Examination
+An introductory examination of a supplied disk image using The Sleuth Kit tools `mmls` and `fls`.
 
-[View project](project-1-digital-forensics/README.md)
+- [Project overview](project-1-digital-forensics/README.md)
+- [Methodology and interpretation](project-1-digital-forensics/METHODOLOGY.md)
 
 ### 2. Linux Command-Line and Bash Scripting Fundamentals
-A practical exercise covering shell navigation, file inspection, an interactive Bash script, file permissions and introductory attempts to use process-priority commands.
+An introductory Linux practical covering shell navigation, an interactive Bash script, permissions and troubleshooting.
 
-[View project](project-2-bash-linux-fundamentals/README.md)
+- [Project overview](project-2-bash-linux-fundamentals/README.md)
+- [Cleaned-up script example](project-2-bash-linux-fundamentals/welcomeScript.sh)
+- [Script explanation](project-2-bash-linux-fundamentals/EXPLANATION.md)
 
-## About this portfolio
-These write-ups describe only what is visible in the original practical evidence. They do not claim a complete forensic investigation, deleted-file recovery, advanced scripting or professional security operations experience.
+## Evidence and integrity
 
-Evidence screenshots will be added only after a separate privacy review. This repository is private while the portfolio is being prepared.
+The write-ups distinguish between:
+- what is directly visible in the original coursework screenshots;
+- a cleaned-up teaching example created to explain the demonstrated script behaviour;
+- further work that has not yet been completed.
+
+Original coursework files are retained separately. Public-facing evidence is being reviewed for usernames, local paths, network identifiers and other information that should not be disclosed.
+
+## Current scope
+
+These are introductory learning exercises. They do not claim a complete forensic investigation, verified hash analysis, deleted-file recovery, advanced Bash automation, professional SOC experience or an authorised external penetration test.
+
+## About
+
+This repository is being prepared as supporting evidence for entry-level and graduate cybersecurity opportunities. It is kept private while the content and evidence are reviewed.
