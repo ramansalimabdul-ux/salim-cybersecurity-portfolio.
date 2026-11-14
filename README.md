@@ -10,7 +10,7 @@ An introductory workflow using Kali Linux tools to inspect a disk image's partit
 [View project](project-1-digital-forensics/README.md)
 
 ### 2. Linux Command-Line and Bash Scripting Fundamentals
-A practical exercise covering shell navigation, file inspection, an interactive Bash script, file permissions and basic process inspection.
+A practical exercise covering shell navigation, file inspection, an interactive Bash script, file permissions and introductory attempts to use process-priority commands.
 
 [View project](project-2-bash-linux-fundamentals/README.md)
 
