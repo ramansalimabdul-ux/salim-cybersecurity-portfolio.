@@ -17,17 +17,35 @@ A simulated employee reported being unable to sign in after several password att
 
 ## Evidence
 
+### 1. Lockout rule applied to the test account
+
+![Effective Active Directory policy showing a threshold of three failed attempts and a 30-minute reset window and lockout duration](active-directory-lockout-policy.jpg)
+
+The policy `itsl-1-alex-lockout` applied to the test user. It set the threshold to three failed attempts, with a 30-minute counter reset window and a 30-minute lockout duration.
+
+### 2. Windows audit trail for the recovery
+
+![Chronological Windows Security records for the lockout, unlock, password resets, password change and successful authentication](windows-security-timeline.jpg)
+
+The Security log records the lockout (`4740`), manual unlock (`4767`), administrative password resets (`4724`), password change (`4723`), and successful logon (`4624`). The screenshot shows Audit Success records associated with the test account. Times are from the lab server clock.
+
+### 3. Account state after successful authentication
+
 ![Terminal output showing the test account, successful logon event 4624, unlocked status and zero failed attempts](active-directory-verification.jpg)
 
-*Final Active Directory check. The timestamp is displayed in the lab server’s local time.*
+The new credentials authenticated against the domain controller. Active Directory showed the test account enabled and unlocked with zero failed attempts.
+
+### 4. Recovery recorded in Jira
 
 ![Cropped Jira internal note describing the reset, successful authentication and test scope](jira-verification-note.jpg)
 
-*The internal verification note saved on Jira incident `ITSL-1`.*
+The internal note records the recovery steps, verification result, and scope on `ITSL-1`.
+
+### 5. Ticket closure verified after refresh
 
 ![Jira issue ITSL-1 showing Completed status and Fixed resolution](jira-closure.jpg)
 
-*The Jira status and resolution after reloading the ticket.*
+Jira retained **Completed** and **Fixed** after the ticket was reloaded.
 
 ## Scope
 
