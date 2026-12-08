@@ -13,6 +13,7 @@ A simulated employee reported being unable to sign in after several password att
 | Unlock | Used **Unlock account** in Active Directory Users and Computers. The account stayed enabled, and Security Event `4767` confirmed the unlock. |
 | Troubleshoot | The next sign-in failed. Set a temporary password and verified the administrative reset in Event `4724`. Changed the temporary password and checked the updated password timestamp. When a retry failed, Event `4625` substatus `0xC000006A` indicated an incorrect password. I paused further attempts to avoid another lockout. |
 | Verify | After the 30-minute counter window, a directory query authenticated with the test user’s new credentials. Event `4624` recorded the successful logon. The account was enabled and unlocked with zero failed attempts. |
+| Close | Saved the verification note in Jira. The Resolve form initially offered no choices because the site had no resolution values. Once **Fixed** was available, I resolved the ticket and refreshed it to verify the saved status. |
 
 ## Evidence
 
@@ -24,6 +25,10 @@ A simulated employee reported being unable to sign in after several password att
 
 *The internal verification note saved on Jira incident `ITSL-1`.*
 
+![Jira issue ITSL-1 showing Completed status and Fixed resolution](jira-closure.jpg)
+
+*The Jira status and resolution after reloading the ticket.*
+
 ## Scope
 
-The final check verified domain authentication from the lab server. An interactive sign-in from a separate workstation was outside the setup. Jira saved the recovery note, and the ticket remained Open because the Resolve form required a resolution but offered no selectable values.
+The final check verified domain authentication from the lab server. An interactive sign-in from a separate workstation was outside the setup.
