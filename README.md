@@ -17,6 +17,11 @@ An introductory Linux practical covering shell navigation, an interactive Bash s
 - [Cleaned-up script example](project-2-bash-linux-fundamentals/welcomeScript.sh)
 - [Script explanation](project-2-bash-linux-fundamentals/EXPLANATION.md)
 
+### 3. First-line IT Support — Windows Account Lockout
+A simulated help-desk incident covering Jira triage, Active Directory recovery, and authentication verification.
+
+- [Case write-up and evidence](case-01-account-lockout/README.md)
+
 ## Evidence and integrity
 
 The write-ups distinguish between:
