@@ -27,6 +27,11 @@ A lab service request covering Active Directory account provisioning, direct rol
 
 - [Case write-up and evidence](case-02-new-starter-onboarding/README.md)
 
+### 5. First-line IT Support — Employee Offboarding
+A lab service request covering approved account disablement, group access removal, Windows Security log verification, and Jira closure.
+
+- [Case write-up and evidence](case-03-employee-offboarding/README.md)
+
 ## Evidence and integrity
 
 The write-ups distinguish between:
