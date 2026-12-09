@@ -22,6 +22,11 @@ A simulated help-desk incident covering Jira triage, Active Directory recovery, 
 
 - [Case write-up and evidence](case-01-account-lockout/README.md)
 
+### 4. First-line IT Support — New Starter Onboarding
+A lab service request covering Active Directory account provisioning, direct role group membership, and Jira closure.
+
+- [Case write-up and evidence](case-02-new-starter-onboarding/README.md)
+
 ## Evidence and integrity
 
 The write-ups distinguish between:
