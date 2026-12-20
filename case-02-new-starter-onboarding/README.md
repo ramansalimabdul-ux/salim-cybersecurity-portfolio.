@@ -1,4 +1,9 @@
-# First-line IT support lab | New starter onboarding
+# 04 | IT Support — New Starter Onboarding
+
+[← Portfolio overview](../README.md)
+
+**Lab case:** ITSL-2 · Resolved / Fixed  
+**Tools:** Active Directory, Jira Service Management
 
 **Request.** Set up a standard Active Directory account for a fictional new starter in Accounts and add it to the lab’s `Accounts-Staff` group.
 
