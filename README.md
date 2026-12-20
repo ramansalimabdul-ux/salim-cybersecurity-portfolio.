@@ -1,67 +1,51 @@
-# Cybersecurity Practical Portfolio
+# Salim — Cybersecurity & IT Support Portfolio
 
-A developing portfolio of practical work completed during and after MSc Cybersecurity study. The projects are written to show the task, commands used, observed results, troubleshooting and the limits of the available evidence.
+MSc Cybersecurity graduate (Merit), University of Worcester. This portfolio documents practical work in network security, incident triage, identity and access management, Linux and digital forensics. Each case explains the task, the evidence, the outcome and the limits of the investigation.
 
-## Projects
+**Focus:** Junior SOC Analyst · Cybersecurity Analyst · First-line IT Support
 
-### 1. Digital Forensics — Initial Disk-Image Examination
-An introductory examination of a supplied disk image using The Sleuth Kit tools `mmls` and `fls`.
+## Featured investigations
 
-- [Project overview](project-1-digital-forensics/README.md)
-- [Methodology and interpretation](project-1-digital-forensics/METHODOLOGY.md)
+| Project | What it demonstrates | Outcome |
+| --- | --- | --- |
+| [07 · OT network anomaly detection](project-7-ot-network-anomaly/README.md) | Wireshark, comparative traffic analysis, service-specific filtering and evidence interpretation | Identified 255 TCP-analysis-flagged packets associated with port 8080; assessed alternative explanations and limits |
+| [08 · OT incident triage and escalation](project-8-ot-incident-triage/README.md) | Jira Service Management, incident ownership, provisional priority and escalation assessment | Lab ticket ITSL-4 recorded and moved to Work in progress |
+| [06 · Modbus TCP traffic analysis](project-6-ot-modbus-analysis/README.md) | Industrial protocol inspection, request/response matching, baseline analysis | Identified eight recurring polling bursts approximately two seconds apart |
 
-### 2. Linux Command-Line and Bash Scripting Fundamentals
-An introductory Linux practical covering shell navigation, an interactive Bash script, permissions and troubleshooting.
+## Project directory
 
-- [Project overview](project-2-bash-linux-fundamentals/README.md)
-- [Cleaned-up script example](project-2-bash-linux-fundamentals/welcomeScript.sh)
-- [Script explanation](project-2-bash-linux-fundamentals/EXPLANATION.md)
+### Security operations and OT security
 
-### 3. First-line IT Support — Windows Account Lockout
-A simulated help-desk incident covering Jira triage, Active Directory recovery, and authentication verification.
+| No. | Case study | Tools |
+| --- | --- | --- |
+| 06 | [Modbus TCP traffic analysis](project-6-ot-modbus-analysis/README.md) | Wireshark, Modbus TCP, CSV |
+| 07 | [Network anomaly detection and traffic investigation](project-7-ot-network-anomaly/README.md) | Wireshark, Zero-SWARM dataset, CSV |
+| 08 | [Incident triage and escalation assessment](project-8-ot-incident-triage/README.md) | Jira Service Management, Wireshark evidence |
 
-- [Case write-up and evidence](case-01-account-lockout/README.md)
+### IT support and identity management
 
-### 4. First-line IT Support — New Starter Onboarding
-A lab service request covering Active Directory account provisioning, direct role group membership, and Jira closure.
+| No. | Case study | Tools |
+| --- | --- | --- |
+| 03 | [Windows account lockout](case-01-account-lockout/README.md) | Active Directory, Windows Security logs, Jira |
+| 04 | [New starter onboarding](case-02-new-starter-onboarding/README.md) | Active Directory, security group membership, Jira |
+| 05 | [Employee offboarding](case-03-employee-offboarding/README.md) | Active Directory, Windows Security logs, Jira |
 
-- [Case write-up and evidence](case-02-new-starter-onboarding/README.md)
+### Cybersecurity fundamentals
 
-### 5. First-line IT Support — Employee Offboarding
-A lab service request covering approved account disablement, group access removal, Windows Security log verification, and Jira closure.
+| No. | Case study | Supporting material |
+| --- | --- | --- |
+| 01 | [Initial disk-image examination](project-1-digital-forensics/README.md) | [Forensic methodology](project-1-digital-forensics/METHODOLOGY.md) |
+| 02 | [Linux command-line and Bash scripting](project-2-bash-linux-fundamentals/README.md) | [Script example](project-2-bash-linux-fundamentals/welcomeScript.sh) · [Script explanation](project-2-bash-linux-fundamentals/EXPLANATION.md) |
 
-- [Case write-up and evidence](case-03-employee-offboarding/README.md)
+## Selected technical evidence
 
-### 6. OT Security — Modbus TCP Traffic Analysis
-A guided offline Wireshark investigation of a supplied packet capture, examining register reads, request/response pairing, periodic polling and potential deviations.
+- [Modbus polling graph](project-6-ot-modbus-analysis/evidence/modbus-polling-graph.webp) and [CSV export](project-6-ot-modbus-analysis/evidence/modbus-polling-data.csv)
+- [Normal traffic graph](project-7-ot-network-anomaly/evidence/normal-traffic.webp) and [abnormal traffic graph](project-7-ot-network-anomaly/evidence/abnormal-traffic.webp)
+- [TCP analysis flags isolated to port 8080](project-7-ot-network-anomaly/evidence/tcp-flags-port-8080.png)
+- [Windows account recovery audit trail](case-01-account-lockout/windows-security-timeline.jpg)
 
-- [Case study, findings and evidence](project-6-ot-modbus-analysis/README.md)
-- [Polling graph](project-6-ot-modbus-analysis/evidence/modbus-polling-graph.webp)
-- [Exported traffic data](project-6-ot-modbus-analysis/evidence/modbus-polling-data.csv)
+## Evidence and scope
 
-### 7. OT Security — Network Anomaly Detection and Traffic Investigation
-A comparative offline investigation of normal and labelled attack traffic from the Zero-SWARM research dataset. Includes conversation analysis, traffic-rate comparison, TCP flag isolation and a scoped assessment of possible operational impact.
+The projects comprise reconstructed coursework, guided practical exercises and simulated service-desk incidents. Original screenshots and exported data are distinguished from cleaned-up teaching examples, assisted analysis and proposed follow-up actions. Third-party captures are linked to their publishers rather than redistributed.
 
-- [Investigation report and evidence](project-7-ot-network-anomaly/README.md)
-
-### 8. OT Security — Incident Triage and Escalation Assessment
-A simulated Jira Service Management incident linking network evidence to provisional severity, ownership, investigation status and escalation criteria.
-
-- [Incident triage case study](project-8-ot-incident-triage/README.md)
-
-## Evidence and integrity
-
-The write-ups distinguish between:
-- what is directly visible in the original coursework screenshots;
-- a cleaned-up teaching example created to explain the demonstrated script behaviour;
-- further work that has not yet been completed.
-
-Original coursework files are retained separately. Public-facing evidence is being reviewed for usernames, local paths, network identifiers and other information that should not be disclosed.
-
-## Current scope
-
-These are introductory learning exercises. They do not claim a complete forensic investigation, verified hash analysis, deleted-file recovery, advanced Bash automation, professional SOC experience or an authorised external penetration test.
-
-## About
-
-This repository is being prepared as supporting evidence for entry-level and graduate cybersecurity opportunities. It contains selected public-facing learning exercises; these are not claims of production OT or SOC experience.
+Completed lab results are not claims of production SOC, OT or professional incident-response experience. The OT incident remains open because compromise and operational impact have not been established. Private Jira workspace links are not published here.
