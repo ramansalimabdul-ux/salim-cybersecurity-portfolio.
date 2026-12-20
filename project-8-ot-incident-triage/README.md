@@ -1,0 +1,51 @@
+# OT security incident triage in Jira
+
+**Lab case:** ITSL-4 · Incident · Medium priority · Work in progress
+
+## Scenario
+
+Following the [Zero-SWARM packet analysis](../project-7-ot-network-anomaly/README.md), I used a simulated alert to practise the next stage of a security operations workflow: recording the evidence, assessing scope and deciding whether escalation is warranted. No live infrastructure was involved.
+
+## Evidence reviewed
+
+| Metric | Normal capture | Flooding-labelled capture |
+|---|---:|---:|
+| Total packets | 195,362 | 69,609 |
+| Mean packets per 1-second bin | 97.93 | 116.79 |
+| TCP conversations | 1 | 497 |
+| Packets matching TCP analysis flags | 0 | 255 |
+
+All 255 TCP-analysis-flagged packets in the flooding-labelled capture were associated with port 8080; none matched port 502. The HTTP service showed repeated runtime-log requests and successful responses. No Modbus exception codes were observed in that capture. The captures have different durations and server addresses, so these observations cannot establish causation or prove a compromise.
+
+## Jira record and triage decision
+
+The incident was created in a personal IT Support Lab using Jira Service Management's **Report a system problem** request type. The technical findings and evidence links were recorded in the description. The ticket was assigned to the lab analyst and transitioned from **Open** to **Work in progress** using the Investigate workflow.
+
+- Priority and urgency: Medium (provisional).
+- Impact: not established; left unset.
+- Disposition: investigation continuing, not resolved.
+- No production notification, containment, remediation or escalation was performed.
+
+The reasoning was to investigate what caused the alert, find out which assets may be affected, assess how serious the situation is, and document and discuss the findings with the appropriate team before deciding how to proceed.
+
+## Proposed handover and escalation
+
+| Question | Next investigation step |
+|---|---|
+| Is the HTTP behaviour expected? | Verify the service purpose and authorised clients with its owner. |
+| Is industrial communication affected? | Review request/response timing, service health, controller telemetry and operator reports. |
+| Is there evidence of wider compromise? | Correlate application, endpoint and network logs and confirm asset scope. |
+| Does the incident require escalation? | Escalate to OT/security incident response for a credible threat, confirmed operational impact, or other urgent risk under the organisation's procedure. |
+
+Maintain the incident record with timestamps, observations and decisions. Avoid unilateral changes to operational systems and preserve evidence before any authorised response.
+
+## What I learned
+
+A traffic anomaly is a starting point for investigation, not proof that an attack succeeded. The value of Jira in this exercise was to make the technical findings actionable: assign ownership, record severity, preserve context and identify the next decision without overstating the evidence.
+
+## Evidence and limitations
+
+- [Packet capture analysis, screenshots and CSV exports](../project-7-ot-network-anomaly/README.md).
+- [Public research dataset](https://zenodo.org/records/15082260).
+- The ticket key, priority, assignment and status were verified in Jira. The private Jira workspace URL and screenshot are not published here.
+- This was a guided learning exercise, not a production incident, and the proposed team discussion and escalation were not carried out.
