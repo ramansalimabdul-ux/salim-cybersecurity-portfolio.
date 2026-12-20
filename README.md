@@ -1,6 +1,6 @@
 # Cybersecurity Practical Portfolio
 
-A developing portfolio of practical work completed during MSc Cybersecurity study. The projects are written to show the task, commands used, observed results, troubleshooting and the limits of the available evidence.
+A developing portfolio of practical work completed during and after MSc Cybersecurity study. The projects are written to show the task, commands used, observed results, troubleshooting and the limits of the available evidence.
 
 ## Projects
 
@@ -32,6 +32,13 @@ A lab service request covering approved account disablement, group access remova
 
 - [Case write-up and evidence](case-03-employee-offboarding/README.md)
 
+### 6. OT Security — Modbus TCP Traffic Analysis
+A guided offline Wireshark investigation of a supplied packet capture, examining register reads, request/response pairing, periodic polling and potential deviations.
+
+- [Case study, findings and evidence](project-6-ot-modbus-analysis/README.md)
+- [Polling graph](project-6-ot-modbus-analysis/evidence/modbus-polling-graph.webp)
+- [Exported traffic data](project-6-ot-modbus-analysis/evidence/modbus-polling-data.csv)
+
 ## Evidence and integrity
 
 The write-ups distinguish between:
@@ -47,4 +54,4 @@ These are introductory learning exercises. They do not claim a complete forensic
 
 ## About
 
-This repository is being prepared as supporting evidence for entry-level and graduate cybersecurity opportunities. It is kept private while the content and evidence are reviewed.
+This repository is being prepared as supporting evidence for entry-level and graduate cybersecurity opportunities. It contains selected public-facing learning exercises; these are not claims of production OT or SOC experience.
