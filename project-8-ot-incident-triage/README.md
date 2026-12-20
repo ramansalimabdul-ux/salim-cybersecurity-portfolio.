@@ -1,6 +1,12 @@
-# OT security incident triage in Jira
+# 08 | OT Security — Incident Triage and Escalation Assessment
 
-**Lab case:** ITSL-4 · Incident · Medium priority · Work in progress
+[← Portfolio overview](../README.md)
+
+**Lab case:** ITSL-4 · Incident · Medium priority · Work in progress  
+**Date:** 20 December 2026  
+**Tools:** Jira Service Management, Wireshark evidence and CSV exports
+
+**Assessment:** Investigate and consult the appropriate team. Compromise and operational impact remain unconfirmed.
 
 ## Scenario
 
@@ -19,7 +25,7 @@ All 255 TCP-analysis-flagged packets in the flooding-labelled capture were assoc
 
 ## Jira record and triage decision
 
-The incident was created in a personal IT Support Lab using Jira Service Management's **Report a system problem** request type. The technical findings and evidence links were recorded in the description. The ticket was assigned to the lab analyst and transitioned from **Open** to **Work in progress** using the Investigate workflow.
+With assistance, the incident was created in a personal IT Support Lab using Jira Service Management's **Report a system problem** request type. The technical findings and evidence links were recorded in the description. The ticket was assigned to the lab analyst and transitioned from **Open** to **Work in progress** using the Investigate workflow.
 
 - Priority and urgency: Medium (provisional).
 - Impact: not established; left unset.
@@ -28,7 +34,7 @@ The incident was created in a personal IT Support Lab using Jira Service Managem
 
 The reasoning was to investigate what caused the alert, find out which assets may be affected, assess how serious the situation is, and document and discuss the findings with the appropriate team before deciding how to proceed.
 
-## Proposed handover and escalation
+## Proposed investigation, handover and escalation
 
 | Question | Next investigation step |
 |---|---|
@@ -46,6 +52,8 @@ A traffic anomaly is a starting point for investigation, not proof that an attac
 ## Evidence and limitations
 
 - [Packet capture analysis, screenshots and CSV exports](../project-7-ot-network-anomaly/README.md).
+- [Port 8080 analysis flags](../project-7-ot-network-anomaly/evidence/tcp-flags-port-8080.png) and [port 502 filter result](../project-7-ot-network-anomaly/evidence/tcp-flags-port-502.webp).
+- [Normal traffic CSV](../project-7-ot-network-anomaly/evidence/normal-traffic.csv) and [abnormal traffic CSV](../project-7-ot-network-anomaly/evidence/abnormal-traffic.csv).
 - [Public research dataset](https://zenodo.org/records/15082260).
 - The ticket key, priority, assignment and status were verified in Jira. The private Jira workspace URL and screenshot are not published here.
 - This was a guided learning exercise, not a production incident, and the proposed team discussion and escalation were not carried out.
