@@ -1,4 +1,6 @@
-# Case 03 | Employee offboarding
+# 05 | IT Support — Employee Offboarding
+
+[← Portfolio overview](../README.md)
 
 **Jira:** ITSL-3 · Resolved / Fixed  
 **Environment:** Simulated help desk, Jira Service Management, and Windows Server Active Directory  
@@ -6,7 +8,7 @@
 
 ## Request
 
-The simulated Accounts manager approved immediate offboarding for Jenny Saim. The request covered disabling the test account, removing its direct `Accounts-Staff` membership, and retaining the account record. ITSL-2 documents the original onboarding.
+The simulated Accounts manager approved immediate offboarding for Jenny Saim. The request covered disabling the test account, removing its direct `Accounts-Staff` membership, and retaining the account record. [ITSL-2 documents the original onboarding](../case-02-new-starter-onboarding/README.md).
 
 ## Actions and verification
 
