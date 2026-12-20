@@ -39,6 +39,11 @@ A guided offline Wireshark investigation of a supplied packet capture, examining
 - [Polling graph](project-6-ot-modbus-analysis/evidence/modbus-polling-graph.webp)
 - [Exported traffic data](project-6-ot-modbus-analysis/evidence/modbus-polling-data.csv)
 
+### 7. OT Security — Network Anomaly Detection and Traffic Investigation
+A comparative offline investigation of normal and labelled attack traffic from the Zero-SWARM research dataset. Includes conversation analysis, traffic-rate comparison, TCP flag isolation and a scoped assessment of possible operational impact.
+
+- [Investigation report and evidence](project-7-ot-network-anomaly/README.md)
+
 ## Evidence and integrity
 
 The write-ups distinguish between:
