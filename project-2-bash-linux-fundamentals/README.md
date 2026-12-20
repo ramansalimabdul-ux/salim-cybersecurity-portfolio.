@@ -1,4 +1,6 @@
-# Linux Command-Line and Bash Scripting Fundamentals
+# 02 | Linux — Command-Line and Bash Scripting Fundamentals
+
+[← Portfolio overview](../README.md)
 
 **Context:** Introductory practical work in Kali Linux. Reconstructed from supplied screenshots dated October 2025.
 
@@ -33,4 +35,4 @@ The first script execution attempt returned `permission denied`, after which `ch
 Introductory Linux command-line use, basic script creation, interactive input, variables, file permissions and early exploration of process-priority commands.
 
 ## Evidence
-Evidence screenshots will be added after checking them for personal usernames, local paths, host/network details and institutional information.
+The original screenshots are not currently published here. The [cleaned-up script example](welcomeScript.sh) and [script explanation](EXPLANATION.md) are supporting teaching material, not substitutes for the original screenshots.
