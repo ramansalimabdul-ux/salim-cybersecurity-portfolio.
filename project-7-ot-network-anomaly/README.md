@@ -118,3 +118,17 @@ I would not recommend immediately disconnecting the device solely on the basis o
 - This is a learning exercise, not production SOC or OT incident-response experience.
 
 **Related project:** [08 | Jira incident triage and escalation assessment](../project-8-ot-incident-triage/README.md).
+
+## Supplementary evidence
+
+These additional screenshots are from the supplied research captures. They record the investigation steps rather than proving compromise.
+
+| Normal capture | Flooding-labelled capture |
+| --- | --- |
+| [Modbus packet overview](evidence/normal-modbus-packet-overview.webp) | [Modbus packet overview](evidence/abnormal-modbus-packet-overview.webp) |
+| [IPv4 conversation](evidence/normal-ipv4-conversation.webp) | [IPv4 conversation durations](evidence/abnormal-ipv4-conversation-durations.webp) |
+| [I/O graph settings](evidence/normal-io-graph-settings.webp) | [I/O graph settings](evidence/abnormal-io-graph-settings.webp) |
+| — | [IPv6 conversations](evidence/abnormal-ipv6-conversations.webp) |
+| — | [IPv6 conversation durations](evidence/abnormal-ipv6-conversation-durations.webp) |
+| — | [TCP port 8080 traffic](evidence/port-8080-traffic.webp) |
+| — | [HTTP request filter including discovery traffic](evidence/http-requests-all-protocols.webp) |

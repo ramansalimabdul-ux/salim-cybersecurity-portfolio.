@@ -49,11 +49,17 @@ Maintain the incident record with timestamps, observations and decisions. Avoid 
 
 A traffic anomaly is a starting point for investigation, not proof that an attack succeeded. The value of Jira in this exercise was to make the technical findings actionable: assign ownership, record severity, preserve context and identify the next decision without overstating the evidence.
 
+## Jira evidence
+
+![Sanitised Jira lab incident showing ITSL-4, documented analysis, Medium priority and Work in progress status](evidence/jira-incident-triage-redacted.webp)
+
+*Actual lab ticket captured after refresh. Account names and navigation are masked or cropped. The investigation remains open.*
+
 ## Evidence and limitations
 
 - [Packet capture analysis, screenshots and CSV exports](../project-7-ot-network-anomaly/README.md).
 - [Port 8080 analysis flags](../project-7-ot-network-anomaly/evidence/tcp-flags-port-8080.png) and [port 502 filter result](../project-7-ot-network-anomaly/evidence/tcp-flags-port-502.webp).
 - [Normal traffic CSV](../project-7-ot-network-anomaly/evidence/normal-traffic.csv) and [abnormal traffic CSV](../project-7-ot-network-anomaly/evidence/abnormal-traffic.csv).
 - [Public research dataset](https://zenodo.org/records/15082260).
-- The ticket key, priority, assignment and status were verified in Jira. The private Jira workspace URL and screenshot are not published here.
+- The ticket key, priority, assignment and status were verified in Jira after saving and refreshing the ticket. The private Jira workspace URL is not published.
 - This was a guided learning exercise, not a production incident, and the proposed team discussion and escalation were not carried out.

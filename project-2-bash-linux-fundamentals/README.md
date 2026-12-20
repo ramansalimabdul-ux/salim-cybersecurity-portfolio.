@@ -35,4 +35,14 @@ The first script execution attempt returned `permission denied`, after which `ch
 Introductory Linux command-line use, basic script creation, interactive input, variables, file permissions and early exploration of process-priority commands.
 
 ## Evidence
-The original screenshots are not currently published here. The [cleaned-up script example](welcomeScript.sh) and [script explanation](EXPLANATION.md) are supporting teaching material, not substitutes for the original screenshots.
+Two saved indexed excerpts from the coursework evidence are included below. These are not full original screenshots. The name entered into the script has been redacted for privacy; the prompts, error and output are unchanged.
+
+### Script source excerpt
+
+![Indexed excerpt of the Bash script source](evidence/bash-script-source-indexed.png)
+
+### Execution excerpt
+
+![Indexed Bash execution excerpt showing the prompts, chapter number, output and command error](evidence/bash-successful-execution-redacted.png)
+
+The [cleaned-up script example](welcomeScript.sh) and [script explanation](EXPLANATION.md) are supporting teaching material, not substitutes for the original evidence.
