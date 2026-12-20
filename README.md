@@ -43,6 +43,8 @@ MSc Cybersecurity graduate (Merit), University of Worcester. This portfolio docu
 - [Normal traffic graph](project-7-ot-network-anomaly/evidence/normal-traffic.webp) and [abnormal traffic graph](project-7-ot-network-anomaly/evidence/abnormal-traffic.webp)
 - [TCP analysis flags isolated to port 8080](project-7-ot-network-anomaly/evidence/tcp-flags-port-8080.png)
 - [Windows account recovery audit trail](case-01-account-lockout/windows-security-timeline.jpg)
+- [Bash execution evidence](project-2-bash-linux-fundamentals/evidence/bash-successful-execution-redacted.png)
+- [Sanitised Jira incident record](project-8-ot-incident-triage/evidence/jira-incident-triage-redacted.webp)
 
 ## Evidence and scope
 

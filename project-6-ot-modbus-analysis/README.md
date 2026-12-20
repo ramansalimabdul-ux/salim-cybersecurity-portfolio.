@@ -109,3 +109,17 @@ In a real OT environment, a significant change in polling frequency, unexpected 
 The linked screenshots and graph are from my actual Wireshark session. The CSV is the exported graph data. The third-party packet capture is referenced at its source rather than redistributed here.
 
 **Related project:** [07 | OT network anomaly detection](../project-7-ot-network-anomaly/README.md).
+
+## Supplementary evidence
+
+Additional Wireshark screenshots are linked below to preserve the investigation record without repeating the main analysis. The capture contains loopback sample traffic.
+
+| Evidence | What it shows |
+| --- | --- |
+| [Reference 30 request](evidence/06-request-address-30.webp) | Starting address and word count for the second read |
+| [Reference 90 request](evidence/07-request-address-90.webp) | Next contiguous register range |
+| [Response starting at register 150](evidence/08-response-registers-150.webp) | Register values and response byte count |
+| [Function-code exclusion check](evidence/09-function-code-5-exclusion.webp) | Preliminary filter excluding function 5; not sufficient alone to rule out writes |
+| [Modbus packet overview](evidence/10-modbus-filter-overview.webp) | Decoded queries and responses |
+| [One-second I/O graph](evidence/11-io-graph-one-second.webp) | Recurring traffic bursts |
+| [100 ms I/O graph settings](evidence/12-io-graph-100ms-settings.webp) | Finer timing resolution used for the published export |
