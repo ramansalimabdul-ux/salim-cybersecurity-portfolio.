@@ -1,4 +1,6 @@
-# OT Security — Network Anomaly Detection and Traffic Investigation
+# 07 | OT Security — Network Anomaly Detection and Traffic Investigation
+
+[← Portfolio overview](../README.md)
 
 **Date:** 20 December 2026  
 **Tools:** Wireshark 5.0.1, exported I/O graph CSVs  
@@ -114,3 +116,5 @@ I would not recommend immediately disconnecting the device solely on the basis o
 - The original exported graphs and numerical data are supplied, along with screenshots from my own analysis session. The source packet captures remain linked at their publisher rather than redistributed.
 - The capture alone cannot establish the attack mechanism, authorisation status, device health, response-time degradation, or physical process impact.
 - This is a learning exercise, not production SOC or OT incident-response experience.
+
+**Related project:** [08 | Jira incident triage and escalation assessment](../project-8-ot-incident-triage/README.md).
