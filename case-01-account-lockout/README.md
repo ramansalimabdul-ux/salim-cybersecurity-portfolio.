@@ -1,4 +1,9 @@
-# First-line IT support lab | Windows account lockout
+# 03 | IT Support — Windows Account Lockout
+
+[← Portfolio overview](../README.md)
+
+**Lab case:** ITSL-1 · Completed / Fixed  
+**Tools:** Active Directory, Windows Security logs, Jira Service Management
 
 A simulated employee reported being unable to sign in after several password attempts. I triaged the request in Jira Service Management, reproduced and diagnosed the lockout in Active Directory, recovered the test account, and verified that the domain controller accepted the new credentials.
 
@@ -47,6 +52,6 @@ The internal note records the recovery steps, verification result, and scope on 
 
 Jira retained **Completed** and **Fixed** after the ticket was reloaded.
 
-## Scope
+## Scope and limitations
 
 The final check verified domain authentication from the lab server. An interactive sign-in from a separate workstation was outside the setup.
