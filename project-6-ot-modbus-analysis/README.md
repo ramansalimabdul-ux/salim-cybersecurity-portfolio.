@@ -1,4 +1,6 @@
-# OT Security — Modbus TCP Traffic Analysis
+# 06 | OT Security — Modbus TCP Traffic Analysis
+
+[← Portfolio overview](../README.md)
 
 **Date:** 20 December 2026  
 **Environment:** Guided, offline packet-analysis lab | Wireshark 5.0.1
@@ -105,3 +107,5 @@ In a real OT environment, a significant change in polling frequency, unexpected 
 ## Evidence
 
 The linked screenshots and graph are from my actual Wireshark session. The CSV is the exported graph data. The third-party packet capture is referenced at its source rather than redistributed here.
+
+**Related project:** [07 | OT network anomaly detection](../project-7-ot-network-anomaly/README.md).
