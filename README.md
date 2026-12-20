@@ -44,6 +44,11 @@ A comparative offline investigation of normal and labelled attack traffic from t
 
 - [Investigation report and evidence](project-7-ot-network-anomaly/README.md)
 
+### 8. OT Security — Incident Triage and Escalation Assessment
+A simulated Jira Service Management incident linking network evidence to provisional severity, ownership, investigation status and escalation criteria.
+
+- [Incident triage case study](project-8-ot-incident-triage/README.md)
+
 ## Evidence and integrity
 
 The write-ups distinguish between:
