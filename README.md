@@ -8,9 +8,10 @@ MSc Cybersecurity graduate (Merit), University of Worcester. This portfolio docu
 
 | Project | What it demonstrates | Outcome |
 | --- | --- | --- |
-| [07 · OT network anomaly detection](project-7-ot-network-anomaly/README.md) | Wireshark, comparative traffic analysis, service-specific filtering and evidence interpretation | Identified 255 TCP-analysis-flagged packets associated with port 8080; assessed alternative explanations and limits |
-| [08 · OT incident triage and escalation](project-8-ot-incident-triage/README.md) | Jira Service Management, incident ownership, provisional priority and escalation assessment | Lab ticket ITSL-4 recorded and moved to Work in progress |
-| [06 · Modbus TCP traffic analysis](project-6-ot-modbus-analysis/README.md) | Industrial protocol inspection, request/response matching, baseline analysis | Identified eight recurring polling bursts approximately two seconds apart |
+| [9 · Active Directory and Windows Server operations](project-9-active-directory/README.md) | Access reviews, PowerShell monitoring, file recovery | Verified 84 file operations and recovered eight files with their permissions intact |
+| [7 · OT network anomaly detection](project-7-ot-network-anomaly/README.md) | Wireshark, comparative traffic analysis, service-specific filtering and evidence interpretation | Identified 255 TCP-analysis-flagged packets associated with port 8080; assessed alternative explanations and limits |
+| [8 · OT incident triage and escalation](project-8-ot-incident-triage/README.md) | Jira Service Management, incident ownership, provisional priority and escalation assessment | Lab ticket ITSL-4 recorded and moved to Work in progress |
+| [6 · Modbus TCP traffic analysis](project-6-ot-modbus-analysis/README.md) | Industrial protocol inspection, request/response matching, baseline analysis | Identified eight recurring polling bursts approximately two seconds apart |
 
 ## Project directory
 
@@ -18,27 +19,29 @@ MSc Cybersecurity graduate (Merit), University of Worcester. This portfolio docu
 
 | No. | Case study | Tools |
 | --- | --- | --- |
-| 06 | [Modbus TCP traffic analysis](project-6-ot-modbus-analysis/README.md) | Wireshark, Modbus TCP, CSV |
-| 07 | [Network anomaly detection and traffic investigation](project-7-ot-network-anomaly/README.md) | Wireshark, Zero-SWARM dataset, CSV |
-| 08 | [Incident triage and escalation assessment](project-8-ot-incident-triage/README.md) | Jira Service Management, Wireshark evidence |
+| 6 | [Modbus TCP traffic analysis](project-6-ot-modbus-analysis/README.md) | Wireshark, Modbus TCP, CSV |
+| 7 | [Network anomaly detection and traffic investigation](project-7-ot-network-anomaly/README.md) | Wireshark, Zero-SWARM dataset, CSV |
+| 8 | [Incident triage and escalation assessment](project-8-ot-incident-triage/README.md) | Jira Service Management, Wireshark evidence |
 
 ### IT support and identity management
 
 | No. | Case study | Tools |
 | --- | --- | --- |
-| 03 | [Windows account lockout](case-01-account-lockout/README.md) | Active Directory, Windows Security logs, Jira |
-| 04 | [New starter onboarding](case-02-new-starter-onboarding/README.md) | Active Directory, security group membership, Jira |
-| 05 | [Employee offboarding](case-03-employee-offboarding/README.md) | Active Directory, Windows Security logs, Jira |
+| 9 | [Windows Server lab · Phases 1–9](project-9-active-directory/README.md) | Hyper-V, Active Directory, Group Policy, PowerShell |
+| 3 | [Windows account lockout](case-01-account-lockout/README.md) | Active Directory, Windows Security logs, Jira |
+| 4 | [New starter onboarding](case-02-new-starter-onboarding/README.md) | Active Directory, security group membership, Jira |
+| 5 | [Employee offboarding](case-03-employee-offboarding/README.md) | Active Directory, Windows Security logs, Jira |
 
 ### Cybersecurity fundamentals
 
 | No. | Case study | Supporting material |
 | --- | --- | --- |
-| 01 | [Initial disk-image examination](project-1-digital-forensics/README.md) | [Forensic methodology](project-1-digital-forensics/METHODOLOGY.md) |
-| 02 | [Linux command-line and Bash scripting](project-2-bash-linux-fundamentals/README.md) | [Script example](project-2-bash-linux-fundamentals/welcomeScript.sh) · [Script explanation](project-2-bash-linux-fundamentals/EXPLANATION.md) |
+| 1 | [Initial disk-image examination](project-1-digital-forensics/README.md) | [Forensic methodology](project-1-digital-forensics/METHODOLOGY.md) |
+| 2 | [Linux command-line and Bash scripting](project-2-bash-linux-fundamentals/README.md) | [Script example](project-2-bash-linux-fundamentals/welcomeScript.sh) · [Script explanation](project-2-bash-linux-fundamentals/EXPLANATION.md) |
 
 ## Selected technical evidence
 
+- [Windows Server lab walkthrough · PDF](project-9-active-directory/Salim-Lab.pdf)
 - [Modbus polling graph](project-6-ot-modbus-analysis/evidence/modbus-polling-graph.webp) and [CSV export](project-6-ot-modbus-analysis/evidence/modbus-polling-data.csv)
 - [Normal traffic graph](project-7-ot-network-anomaly/evidence/normal-traffic.webp) and [abnormal traffic graph](project-7-ot-network-anomaly/evidence/abnormal-traffic.webp)
 - [TCP analysis flags isolated to port 8080](project-7-ot-network-anomaly/evidence/tcp-flags-port-8080.png)
