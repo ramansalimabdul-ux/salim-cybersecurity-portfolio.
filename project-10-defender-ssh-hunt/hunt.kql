@@ -1,0 +1,21 @@
+// Reconstructed Defender XDR hunt. Review protocol and process evidence before calling a match SSH.
+// A success can match multiple windows. Count distinct sessions separately.
+let Events = DeviceLogonEvents
+| where Timestamp >= ago(30d)
+| where ActionType in ("LogonFailed", "LogonSuccess")
+| where isnotempty(DeviceId) and isnotempty(RemoteIP) and isnotempty(AccountName) and isnotempty(LogonType)
+| extend Account = strcat(tolower(AccountDomain), "/", tolower(AccountName))
+| project Timestamp, DeviceId, RemoteIP, Account, LogonType, ActionType, LogonId;
+let Bursts = Events
+| where ActionType == "LogonFailed"
+| summarize Failures=count(), LastFailure=max(Timestamp) by DeviceId, RemoteIP, Account, LogonType, Window=bin(Timestamp, 15m)
+| where Failures >= 10;
+Bursts
+| join kind=inner (
+    Events
+    | where ActionType == "LogonSuccess"
+    | project DeviceId, RemoteIP, Account, LogonType, Success=Timestamp, LogonId
+) on DeviceId, RemoteIP, Account, LogonType
+| where Success > LastFailure and Success <= LastFailure + 30m
+| project Window, DeviceId, Account, RemoteIP, LogonType, Failures, LastFailure, Success, LogonId
+| order by Success asc

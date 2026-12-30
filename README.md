@@ -22,6 +22,7 @@ MSc Cybersecurity graduate (Merit), University of Worcester. This portfolio docu
 | 6 | [Modbus TCP traffic analysis](project-6-ot-modbus-analysis/README.md) | Wireshark, Modbus TCP, CSV |
 | 7 | [Network anomaly detection and traffic investigation](project-7-ot-network-anomaly/README.md) | Wireshark, Zero-SWARM dataset, CSV |
 | 8 | [Incident triage and escalation assessment](project-8-ot-incident-triage/README.md) | Jira Service Management, Wireshark evidence |
+| 10 | [Investigating suspicious Linux SSH sign-ins](project-10-defender-ssh-hunt/README.md) | Microsoft Defender XDR, KQL, Python |
 
 ### IT support and identity management
 
